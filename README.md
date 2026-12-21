@@ -34,7 +34,7 @@ colorway, swatches). The 3 and 6 column frames set the grid behavior (2 × 2 edi
   browser and apply inside the Tablet and Mobile frames. Reset returns to the current CSS defaults.
   Comment out its script tag in `index.html` to hide it again.
 - **Viewport switcher** (top right, review tool only): Desktop shows the page as-is; Tablet (820 × 1180)
-  and Mobile (393 × 852) load it in a frame at true size, so the real breakpoints apply. It hides itself
+  and Mobile (360 × 800) load it in a frame at true size, so the real breakpoints apply. It hides itself
   on narrow screens and remembers the last choice.
 
 ## Run locally
